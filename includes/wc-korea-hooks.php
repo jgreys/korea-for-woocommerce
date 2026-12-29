@@ -75,3 +75,13 @@ if ( true == apply_filters( 'wc_korea_checkout_phone_format', true ) ) {
 	);
 
 }
+
+/**
+ * Filter whether to format Korean buyer names in orders and emails.
+ *
+ * @since Unreleased
+ * @param bool $enabled Whether to format buyer names. Default true.
+ */
+if ( apply_filters( 'wc_korea_format_buyer_name', true ) ) {
+	new WC_Korea_Buyer_Name();
+}
