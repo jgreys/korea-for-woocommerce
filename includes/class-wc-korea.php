@@ -137,6 +137,7 @@ class WC_Korea {
 		require_once WC_KOREA_ABSPATH . '/includes/sep/class-wc-korea-daum-sep.php';
 		require_once WC_KOREA_ABSPATH . '/includes/sep/class-wc-korea-naver-sep.php';
 		require_once WC_KOREA_ABSPATH . '/includes/class-wc-korea-helper.php';
+		require_once WC_KOREA_ABSPATH . '/includes/class-wc-korea-buyer-name.php';
 		require_once WC_KOREA_ABSPATH . '/includes/class-wc-korea-postcode.php';
 		require_once WC_KOREA_ABSPATH . '/includes/wc-korea-hooks.php';
 

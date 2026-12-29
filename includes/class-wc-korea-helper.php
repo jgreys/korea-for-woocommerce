@@ -122,4 +122,26 @@ class WC_Korea_Helper {
 		return false;
 	}
 
+	/**
+	 * Join a Hangul name with the family name first.
+	 *
+	 * Leave romanized, mixed-script and incomplete names to WooCommerce.
+	 *
+	 * @param string $first_name Given name.
+	 * @param string $last_name  Family name.
+	 * @return string Empty when the name is not Korean.
+	 */
+	public static function format_korean_name( $first_name, $last_name ) {
+		$first_name = trim( (string) $first_name );
+		$last_name  = trim( (string) $last_name );
+
+		foreach ( array( $first_name, $last_name ) as $name ) {
+			if ( ! preg_match( '/^\p{Hangul}+(?: +\p{Hangul}+)*$/u', $name ) ) {
+				return '';
+			}
+		}
+
+		return $last_name . $first_name;
+	}
+
 }
